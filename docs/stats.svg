@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="210" viewBox="0 0 1280 210" role="img" aria-label="10.4 lakh ASHA workers; they reach about 75% of rural India; every visit is written twice today; with Saathi, one spoken sentence">
+  <rect width="1280" height="210" rx="20" fill="#F5F0E6"/>
+  <g font-family="Georgia, 'Times New Roman', serif" font-weight="700">
+    <text x="40" y="104" font-size="64" fill="#0C3326">10.4 L</text>
+    <text x="360" y="104" font-size="64" fill="#0C3326">~75%</text>
+    <text x="680" y="104" font-size="64" fill="#B42318">2×</text>
+    <text x="1000" y="104" font-size="64" fill="#12804F">1</text>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" fill="#4B5A52">
+    <text x="40" y="146">ASHA workers carry rural</text><text x="40" y="172">India’s front-line healthcare</text>
+    <text x="360" y="146">of the rural population</text><text x="360" y="172">is reached by them</text>
+    <text x="680" y="146">every visit is written today:</text><text x="680" y="172">paper register, then the app</text>
+    <text x="1000" y="146">spoken sentence per visit</text><text x="1000" y="172">with ASHA Saathi</text>
+  </g>
+  <g stroke="#D9D0BE" stroke-width="2"><line x1="330" y1="40" x2="330" y2="180"/><line x1="650" y1="40" x2="650" y2="180"/><line x1="970" y1="40" x2="970" y2="180"/></g>
+  <g fill="#F2A93B"><rect x="40" y="30" width="48" height="6" rx="3"/><rect x="360" y="30" width="48" height="6" rx="3"/><rect x="680" y="30" width="48" height="6" rx="3" fill="#E0483E"/><rect x="1000" y="30" width="48" height="6" rx="3" fill="#1FA36A"/></g>
+</svg>
