@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b5d3b" />
+  <title>ASHA Saathi — speak the visit, skip the register</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">🩺</span>
+      <div>
+        <h1>ASHA Saathi</h1>
+        <p class="tag" data-i18n="tagline">Speak the visit, skip the register</p>
+      </div>
+    </div>
+    <div class="langs" role="radiogroup" aria-label="Language">
+      <button class="lang" data-lang="te" role="radio">తెలుగు</button>
+      <button class="lang" data-lang="hi" role="radio">हिंदी</button>
+      <button class="lang" data-lang="en" role="radio">English</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="mic-zone" aria-live="polite">
+      <button id="mic" class="mic" aria-label="Speak">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-3.08A7 7 0 0 0 19 11h-2z"/></svg>
+      </button>
+      <div class="mic-label">Speak / చెప్పండి / बोलिए</div>
+      <div id="status" class="status"></div>
+      <div id="transcript" class="transcript" hidden></div>
+      <div class="row">
+        <button id="typeToggle" class="ghost" data-i18n="type_instead">⌨️ Type instead</button>
+        <button id="summaryBtn" class="ghost strong" data-i18n="summary_btn">📋 Today's summary</button>
+      </div>
+      <form id="typeForm" class="type-form" hidden>
+        <textarea id="typeInput" rows="3" placeholder="Lakshmi, 7 months pregnant, BP 140 by 90, swelling in feet, iron tablets finished, next visit Monday"></textarea>
+        <button type="submit" class="primary" data-i18n="submit">Submit</button>
+      </form>
+      <details class="demos">
+        <summary data-i18n="try_examples">Try an example (no mic needed)</summary>
+        <div id="demoList" class="demo-list"></div>
+      </details>
+    </section>
+
+    <section id="question" class="card question" hidden>
+      <p id="questionText" class="q-text"></p>
+      <div id="questionOptions" class="options"></div>
+    </section>
+
+    <section id="review" class="card review" hidden>
+      <div id="danger" class="danger" hidden></div>
+      <div class="review-head">
+        <h2 id="rName">—</h2>
+        <span id="rType" class="chip"></span>
+        <span id="rEngine" class="engine"></span>
+      </div>
+      <dl id="rFields" class="fields"></dl>
+      <div class="actions">
+        <button id="saveBtn" class="primary big" data-i18n="save">✓ Correct — Save</button>
+        <button id="fixBtn" class="secondary big" data-i18n="fix">🎤 Change by voice</button>
+        <button id="discardBtn" class="ghost" data-i18n="discard">✕ Discard</button>
+      </div>
+      <p class="hint" data-i18n="fix_hint">Say “correct” to save, or a correction like “change BP to 130 by 85”.</p>
+    </section>
+
+    <section id="summary" class="card" hidden>
+      <h2 data-i18n="summary_title">Today's summary</h2>
+      <pre id="summaryText" class="summary-text"></pre>
+      <div class="actions">
+        <button id="copyBtn" class="secondary" data-i18n="copy">Copy</button>
+        <a id="waBtn" class="primary" target="_blank" rel="noopener" data-i18n="share">Share on WhatsApp</a>
+        <button id="closeSummary" class="ghost" data-i18n="close">Close</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 data-i18n="due_title">Due visits</h2>
+      <ul id="dueList" class="list"></ul>
+    </section>
+    <section class="card">
+      <h2 data-i18n="done_title">Recorded today</h2>
+      <ul id="doneList" class="list"></ul>
+      <button id="resetBtn" class="ghost small" data-i18n="reset">Reset demo data</button>
+    </section>
+
+    <p class="foot" data-i18n="disclaimer">ASHA Saathi records and reminds. It does not diagnose — the ASHA / ANM decides. Data stays on this phone.</p>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <script src="parser.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
